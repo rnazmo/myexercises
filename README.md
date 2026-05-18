@@ -1,1 +1,3 @@
 # myexercises
+
+My exercise log.
